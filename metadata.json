@@ -1,0 +1,6 @@
+{
+  "name": "DU Study Vault",
+  "description": "Soft 3D Claymorphism study resource portal for Delhi University PYQs, Notes, Syllabus, and Important Questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
