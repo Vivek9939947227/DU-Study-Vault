@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import {
   AlertCircle,
   BookOpenCheck,
@@ -178,6 +179,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col">
+      <Analytics />
       <Header
         stats={stats}
         isLoading={isLoading}
