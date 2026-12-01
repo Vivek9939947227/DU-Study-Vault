@@ -6,6 +6,7 @@ import {
   RotateCcw,
   RefreshCw,
 } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import type {
   FilterState,
   StudyResource,
@@ -315,6 +316,7 @@ export default function App() {
       />
 
       <ToastContainer toasts={toasts} onDismiss={dismissToast} />
+      <SpeedInsights />
     </div>
   );
 }
