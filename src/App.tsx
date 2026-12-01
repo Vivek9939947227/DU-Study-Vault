@@ -6,6 +6,7 @@ import {
   RotateCcw,
   RefreshCw,
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import type {
   FilterState,
   StudyResource,
@@ -315,6 +316,7 @@ export default function App() {
       />
 
       <ToastContainer toasts={toasts} onDismiss={dismissToast} />
+      <Analytics />
     </div>
   );
 }
